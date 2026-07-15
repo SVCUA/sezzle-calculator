@@ -58,3 +58,12 @@ func (h *CalculatorHandler) Calculate(c *gin.Context) {
 		},
 	)
 }
+
+
+
+
+
+
+
+
+

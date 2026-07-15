@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { calculate } from "../services/calculatorApi";
+import { calculate } from "../services/calculatorAPI";
 
 function Calculator() {
   const [numberA, setNumberA] = useState("");
@@ -10,6 +10,10 @@ function Calculator() {
   const [loading, setLoading] = useState(false);
 
   const handleCalculate = async () => {
+
+    setError("");
+    setResult(null);
+    
     if (!numberA) {
       setError("Number A is required");
       return;
@@ -20,10 +24,8 @@ function Calculator() {
       return;
     }
 
-    setResult(null);
     try {
       setLoading(true);
-      setError("");
 
       const response = await calculate({
         operation,
