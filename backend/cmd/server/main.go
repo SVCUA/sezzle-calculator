@@ -3,6 +3,7 @@ package main
 import (
 	"log"
 
+	"github.com/gin-contrib/cors"
 	"github.com/gin-gonic/gin"
 
 	"sezzle-calculator/internal/handlers"
@@ -12,6 +13,8 @@ import (
 func main() {
 
 	router := gin.Default()
+
+	router.Use(cors.Default())
 
 	calculatorService := services.NewCalculatorService()
 

@@ -1,10 +1,18 @@
+import Calculator from "./components/Calculator"
+
 function App() {
-  return (
-    <div>
-      <h1>Calculator</h1>
-      <p>Result: 15</p>
-    </div>
-  )
+  return <Calculator />
 }
 
 export default App
+
+
+
+
+
+
+
+
+
+
+
