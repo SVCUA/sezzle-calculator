@@ -1,7 +1,7 @@
 package models
 
 type CalculateRequest struct {
-	Operation string  `json:"operation"`
+	Operation string  `json:"operation" binding:"required"`
 	A         float64 `json:"a"`
 	B         float64 `json:"b"`
 }
