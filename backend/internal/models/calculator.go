@@ -1,4 +1,4 @@
-
+package models
 
 type CalculateRequest struct {
 	Operation string  `json:"operation"`
@@ -7,7 +7,7 @@ type CalculateRequest struct {
 }
 
 type CalculateResponse struct {
-	Resultado float64 `json:"resultado"`
+	Result float64 `json:"result"`
 }
 
 type ErrorResponse struct {
