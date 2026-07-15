@@ -299,6 +299,20 @@ npm run coverage
 
 # Docker
 
+## Docker Architecture
+
+The frontend uses a multi-stage Docker build.
+
+- Stage 1: Build the React application using Node.js and Vite.
+- Stage 2: Serve the generated production assets using Nginx.
+
+The backend uses a multi-stage Go build.
+
+- Stage 1: Compile the Go application.
+- Stage 2: Run only the compiled binary in a lightweight Alpine container.
+
+This approach significantly reduces image size and removes unnecessary build tooling from the runtime containers.
+
 Build containers:
 
 ```bash
@@ -332,7 +346,7 @@ If additional time were available, I would focus on:
 - Improving UI/UX design
 - Increasing frontend test coverage
 - Adding integration tests
-- Implementing multi-stage Docker builds for smaller images
+- Implementing multi-stage Docker builds for smaller images - done
 - Expanding API documentation
 - Supporting additional mathematical operations
 
