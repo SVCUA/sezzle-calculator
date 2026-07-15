@@ -28,6 +28,15 @@ func (s *CalculatorService) Calculate(
 	case "multiply":
 		return a * b, nil
 
+	case "power":
+		return math.Pow(a, b), nil
+
+	case "sqrt":
+		if a < 0 {
+			return 0, errors.New("cannot calculate square root of a negative number")
+		}
+		return math.Sqrt(a), nil
+
 	case "divide":
 
 		if b == 0 {
